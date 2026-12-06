@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TODO: 作品タイトル -->
+    <title>作品タイトルB | Puzzle Device Project SHOWCASE 3 | 明治大学 橋本研究室</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <meta property="og:url" content="https://kougaku-lab.org/event/2027/puzzledevice3/projectB.html">
+    <meta property="og:type" content="article">
+    <meta property="og:description" content="Puzzle Device Showcase 3 出展作品の紹介ページです。">
+    <meta property="og:image" content="https://kougaku-lab.org/event/2027/puzzledevice3/project/ProjectB.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@kougaku_lab">
+</head>
+<body>
+
+    <header class="work-header">
+        <div class="container work-header-inner">
+            <a href="index.html" class="work-header-logo">
+                <img src="image/PuzzleDeviceShowcase3_title.png" alt="PUZZLE DEVICE SHOWCASE 3 トップへ">
+            </a>
+            <a href="index.html#projects" class="back-link">← 作品一覧へ</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== メイン画像・タイトル ===== -->
+        <section class="work-hero">
+            <div class="container">
+                <!-- TODO: メイン画像（トップページのカードと同じ画像でOK） -->
+                <img src="project/ProjectB.png" alt="作品Bのメイン画像" class="work-hero-img">
+                <h1 class="work-title">作品タイトルB</h1>
+                <p class="work-author">制作者: ○○ ○○ ○○</p>
+            </div>
+        </section>
+
+        <!-- ===== ストーリー ===== -->
+        <section style="background-color: white;">
+            <div class="container">
+                <h2>ストーリー</h2>
+                <p class="work-story">
+                    作品の紹介文がここに入ります。ストーリーや、プレイヤーがどのような謎に挑むのかを紹介してください。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 画像ギャラリー =====
+             画像を増やすときは <figure>〜</figure> をコピーして並べてください。
+             画像ファイルは project/B/ フォルダに置くと整理しやすいです。
+             キャプションが不要なら <figcaption> の行は消してOKです。 -->
+        <section style="background-color: var(--bg-left);">
+            <div class="container">
+                <h2>ギャラリー</h2>
+                <div class="gallery">
+                    <figure>
+                        <img src="project/ProjectB.png" alt="画像の説明" loading="lazy">
+                        <figcaption>キャプション（例：装置の全体像）</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="project/ProjectB.png" alt="画像の説明" loading="lazy">
+                        <figcaption>キャプション（例：最初の仕掛け）</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="project/ProjectB.png" alt="画像の説明" loading="lazy">
+                        <figcaption>キャプション（例：内部の回路）</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 動画 =====
+             動画を増やすときは <div class="video-item">〜</div> をコピーしてください。
+
+             ■ YouTube の場合
+               YouTube の「共有」→「埋め込む」で表示される iframe の src を使うか、
+               下の例の VIDEO_ID を動画のID（watch?v=の後ろの文字列）に置き換えてください。
+               <div class="video-frame">
+                   <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="作品紹介動画"
+                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                       allowfullscreen></iframe>
+               </div>
+
+             ■ 動画ファイル（mp4）を直接置く場合
+               project/B/ フォルダに mp4 を置いて、次のように書きます。
+               <div class="video-frame">
+                   <video src="project/B/demo.mp4" controls playsinline preload="metadata"></video>
+               </div>
+        -->
+        <section style="background-color: white;">
+            <div class="container">
+                <h2>動画</h2>
+                <div class="video-list">
+                    <div class="video-item">
+                        <h3>プレイ動画</h3>
+                        <!-- TODO: 下の video-placeholder の div を、上の例の iframe または video に置き換えてください -->
+                        <div class="video-frame video-placeholder">
+                            ここに動画が入ります
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 仕掛け・技術解説 ===== -->
+        <section style="background-color: var(--bg-left);">
+            <div class="container">
+                <h2>仕掛け・使用技術</h2>
+                <p class="work-story">
+                    使用したマイコン・センサ・アクチュエータや、仕掛けの工夫などを紹介してください。（不要ならこのセクションごと削除してOKです）
+                </p>
+            </div>
+        </section>
+
+        <section style="background-color: white;">
+            <div class="container work-nav">
+                <a href="index.html#projects" class="registration-btn">← 作品一覧へ戻る</a>
+                <a href="projectA.html" class="registration-btn">← 前の作品へ</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Hashimoto Laboratory. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
